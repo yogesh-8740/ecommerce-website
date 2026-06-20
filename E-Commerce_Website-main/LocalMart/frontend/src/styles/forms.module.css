@@ -1,0 +1,137 @@
+/* ===== FORM CONTAINER ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+/* ===== FORM GROUP ===== */
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* ===== LABEL ===== */
+.label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* ===== INPUT FIELD ===== */
+.input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+
+  font-size: 0.95rem;
+
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+
+  transition: all 0.25s ease;
+}
+
+/* Placeholder */
+.input::placeholder {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Hover */
+.input:hover {
+  border-color: #d0d0d0;
+}
+
+/* Focus (Zomato red highlight) */
+.input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 2px rgba(226, 55, 68, 0.2);
+  background-color: #fff;
+}
+
+/* ===== BUTTON ===== */
+.button {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+
+  border-radius: 12px;
+  border: none;
+
+  font-weight: 600;
+  font-size: 1rem;
+
+  background: var(--brand-primary);
+  color: white;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  box-shadow: 0 4px 12px rgba(226, 55, 68, 0.25);
+}
+
+/* Hover effect */
+.button:hover {
+  background: var(--brand-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(226, 55, 68, 0.35);
+}
+
+/* Click effect */
+.button:active {
+  transform: scale(0.97);
+}
+
+/* ===== ALT ACTION (LOGIN/SIGNUP LINK) ===== */
+.altAction {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.altAction a {
+  font-weight: 600;
+  color: var(--brand-primary);
+  margin-left: 4px;
+  transition: color 0.2s ease;
+}
+
+.altAction a:hover {
+  color: var(--brand-hover);
+}
+
+/* ===== ERROR MESSAGE ===== */
+.error {
+  font-size: 0.8rem;
+  color: #e23744;
+  margin-top: 4px;
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+.success {
+  font-size: 0.8rem;
+  color: #2e7d32;
+  margin-top: 4px;
+}
+
+/* ===== INPUT WITH ICON ===== */
+.inputWrapper {
+  position: relative;
+}
+
+.inputIcon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.inputWithIcon {
+  padding-left: 2.5rem;
+}

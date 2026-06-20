@@ -1,0 +1,243 @@
+/* ===== PAGE ===== */
+.page {
+  padding: 5.5rem 1rem 2rem;
+  background: var(--bg-secondary);
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 7rem 2rem 2rem;
+  }
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== TITLE ===== */
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.8rem;
+}
+
+.titleIcon {
+  width: 1.8rem;
+  height: 1.8rem;
+  color: var(--brand-primary);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ===== GRID ===== */
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.8rem;
+}
+
+@media (min-width: 1024px) {
+  .contentGrid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* ===== CART LIST ===== */
+.itemList {
+  background: var(--bg-primary);
+  border-radius: 16px;
+
+  padding: 1.2rem;
+
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+
+  transition: 0.3s ease;
+}
+
+.itemList:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* ===== SUMMARY (STICKY LIKE ZOMATO) ===== */
+.summaryWrapper {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+/* ===== EMPTY CART ===== */
+.emptyCart {
+  background: var(--bg-primary);
+  border-radius: 16px;
+
+  padding: 3.5rem 2rem;
+  text-align: center;
+
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+}
+
+.emptyCart h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.emptyCart p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin: 0.6rem 0 1.8rem;
+}
+
+/* ===== SHOP BUTTON ===== */
+.shopButton {
+  display: inline-block;
+
+  background: var(--brand-primary);
+  color: #fff;
+
+  font-weight: 600;
+  font-size: 0.95rem;
+
+  padding: 0.8rem 1.8rem;
+  border-radius: 10px;
+
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(226, 55, 68, 0.25);
+}
+
+.shopButton:hover {
+  background: var(--brand-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(226, 55, 68, 0.35);
+}
+
+/* ===== LOADING ===== */
+.loadingMessage {
+  padding: 4rem 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  min-height: 50vh;
+}
+
+/* ===== ERROR ===== */
+.errorMessage {
+  color: #e23744;
+  background-color: #fff0f1;
+  border: 1px solid #f5c2c7;
+
+  border-radius: 10px;
+  padding: 1rem;
+
+  text-align: center;
+  font-weight: 500;
+}
+
+[data-theme="dark"] .errorMessage {
+  background-color: #2a1a1c;
+  color: #ff9aa2;
+  border-color: #ff4d5a;
+}
+
+/* ===== CART ITEM (OPTIONAL ADD) ===== */
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cartItem:last-child {
+  border-bottom: none;
+}
+
+/* ===== ITEM INFO ===== */
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.itemName {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.itemPrice {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* ===== QUANTITY CONTROL ===== */
+.quantityControl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qtyBtn {
+  width: 28px;
+  height: 28px;
+
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+
+  background: var(--bg-secondary);
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.qtyBtn:hover {
+  background: var(--bg-hover);
+}
+
+.qtyValue {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ===== TOTAL PRICE ===== */
+.total {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+/* ===== PLACE ORDER BUTTON ===== */
+.checkoutBtn {
+  width: 100%;
+  margin-top: 1rem;
+
+  padding: 1rem;
+  border-radius: 12px;
+
+  background: var(--brand-primary);
+  color: white;
+
+  font-weight: 600;
+  font-size: 1rem;
+
+  border: none;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 16px rgba(226, 55, 68, 0.3);
+}
+
+.checkoutBtn:hover {
+  background: var(--brand-hover);
+  transform: translateY(-2px);
+}
